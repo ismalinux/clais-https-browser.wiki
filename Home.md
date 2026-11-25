@@ -1,6 +1,14 @@
-# Download Clais HTTPS Browser v1.0
+# Clais HTTPS Browser v1.0
 
-Click on your operating system below to **start the direct download immediately**:
+A fast, privacy-focused, cross-platform HTTPS web browser built with Python and PyQt6 WebEngine.
+
+## Key Features
+- **HTTPS-Only Security:** Automatically enforces secure HTTPS connections.
+- **Built-in 190+ Language Translator:** Translate text directly from the custom home page.
+- **Custom Error Page:** Linux-inspired purple crash/error screen with quick recovery.
+- **Cross-Platform Ready:** Native packages for Windows, macOS, and all major Linux distributions.
+
+## Direct Downloads (v1.0)
 
 | Operating System | Direct Download |
 | :--- | :--- |
@@ -10,3 +18,6 @@ Click on your operating system below to **start the direct download immediately*
 | **Debian / Ubuntu / Pop!_OS / Mint** | [Download clais-https-browser.deb](/ismalinux/clais-https-browser/releases/download/v1.0/clais-https-browser.deb) |
 | **Fedora / Red Hat / openSUSE** | [Download clais-https-browser.rpm](/ismalinux/clais-https-browser/releases/download/v1.0/clais-https-browser-1.0-2.noarch.rpm) |
 | **Arch Linux / Manjaro / Omarchy** | [Download clais-https-browser.pkg.tar.zst](/ismalinux/clais-https-browser/releases/download/v1.0/clais-https-browser-1.0-1-any.pkg.tar.zst) |
+
+---
+Created by [@ismalinux](/ismalinux)
